@@ -1,0 +1,147 @@
+
+body{
+    background-color: black;
+}
+header{
+    display: flex;
+    align-items: center;
+    height: 120px;
+    width: 100%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.913);
+    color: rgb(186, 186, 186);
+}
+main{
+    display: flex;
+}
+.chi3ar{
+    margin: 30px;
+    width: 100px;
+    height: 100px;
+    box-shadow: 5px 5px 25px rgba(149, 102, 0, 0.932) ;
+}
+nav a{
+    text-decoration: none;
+    color: rgba(149, 102, 0, 0.932);
+}
+nav{
+    display: flex;
+    margin-left: 55%;
+    gap: 70px;
+    font-size: xx-large;
+}
+.div1{
+    width: 30%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.961);
+  
+}
+.div2{
+    width: 37%;
+    box-shadow:   5px 5px 10px 5px rgba(0, 0, 0, 0.3);
+   
+}
+.div3{
+    padding: 20px;
+    width: 38%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.961);
+    
+}
+/* ---------------------------------------------------------------------------------- */
+.presontation{
+    
+    margin-top: 200px;
+   width: 90%;
+   height: 400px;
+   margin-left: 10%;
+   
+
+   
+}
+.presontation:hover{
+    background: rgba(128, 128, 128, 0.265);
+    transition: 1s;
+    box-shadow: 5px 5px 15px rgba(149, 102, 0, 0.932) ;
+}
+.hr1{
+    margin-top: 20px;
+    border: white 5px solid;
+    width: 120px;
+   border-radius: 10px;
+    text-decoration: solid;
+    margin:20px;
+
+}
+.title-presontation{
+    font-size: 60px;
+    margin:20px;
+
+}
+.p-presontation{
+    margin:40px;
+    font-size: 25px;
+}
+/* ------------------------------------------------------------------------------------------------ */
+.me-information{
+     margin-top: 450px;
+   width: 70%;
+   height: 930px;
+   margin-left: 10%;
+   padding: 20px;
+   
+    
+}
+.me-information:hover{
+    background: rgba(128, 128, 128, 0.265);
+    transition: 1s;
+    box-shadow: 5px 5px 15px rgba(149, 102, 0, 0.932) ;
+}
+.icons{
+    gap: 20px;
+}
+.icons a {
+ color: aliceblue;
+ margin-left: 30px;
+
+}
+h2{
+    text-decoration: solid;
+   
+    
+}
+.ppoo{
+    margin:30px;
+    font-size: 25px;
+}
+.hr2{
+    
+    border: white 2px solid;
+    width: 70%;
+    border-radius: 10px;
+    text-decoration: solid;
+    margin:20px;
+}
+.hr3{
+    
+    border: white 2px solid;
+    width: 70%;
+    border-radius: 10px;
+    text-decoration: solid;
+    margin:20px;
+}
+/* ----------------------------------------------------------------------------------------------------/ */
+footer{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100px;
+    width: 100%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.913);
+   
+}
+.p-footer{
+    color: rgba(149, 102, 0, 0.932);
+    font-size: 20px;
+}
